@@ -21,6 +21,10 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip pyyaml
+
       - name: Validate + Package
         run: |
           python tools/package_skill.py skills/bluesky-api dist
